@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+ <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration-form</title>
+    </head>
+    <body>
+      <h1> User Registration</h1>
+      <form action="/register" method="POST" enctype="multipart/form-data">
+      <fieldset > 
+        <legend> personal Infodmation</legend>
+        <label for="fullname"> Fullname: </label><br>
+        <input type="text" id="fullname" name="fullname" required minlength="3" ><br>
+         <label for="email"> Email: </label><br>
+        <input type="email" id="email" name="Email" required><br>
+         <label for="password"> Password: </label><br>
+        <input type="password" id="password" name="password" required minlength ="8"><br><br>
+           <label for="confirm password"> confirm password: </label><br>
+        <input type="password" id="confirm" name=" confirm" required minlength ="8"><br><br>
+           <label for="dob"> Date of Birth: </label><br>
+        <input type="date" id="dob" name="dob" required ><br><br>
+      </fieldset>
+      <fieldset>
+        <legend> contact Infodmation </legend>
+        <label for="phone">Phone:</label><br>
+       <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-{0-9}[3]-[0-9]{4}" title=""><br>
+        <label for="address">Address:</label><br>
+       <textarea id="address" name="address" rows="3" cols="40"></textarea><br>
+        <label for="city">city:</label><br>
+        <select id="city" name="city"> 
+           <option value=""> </option>
+    <option value="gaza"> Gaza:</option>
+        <option value="Khan younis"> Khan younis:</option>
+            <option value="Rafah"> Rafah:</option>
+           <option value="Deir al Balah"> Deir al Balah:</option>
+         <option value="Jabalia"> Jabalia:</option>
+        </select><br>
+      </fieldset>
+      <fieldset>
+        <legend> preferences</legend>
+         <label for="male">Male</label> 
+        <input type="radio" id="male" name="gender" value="male"> 
+       <label for="female">Female</label> 
+      <input type="radio" id="female" name="gender" value="female"> 
+       <p> checkbox </p>
+         <label for="coding"> coding:</label>
+     <input type="checkbox" id="coding" name="interests" value="coding" ><br>
+      <label for="design"> Design</label>
+     <input type="checkbox" id="design" name="interests" value="design" ><br>
+    <label for="gaming"> gaming:</label>
+     <input type="checkbox" id="gaming" name="interests" value="gaming" ><br>
+        <label for="reading"> Reading :</label>
+     <input type="checkbox" id="reading" name="interests" value="reading" ><br>
+     <label for="sport"> sport:</label>
+     <input type="checkbox" id="sport" name="interests" value="sport" ><br>
+
+     <label for="skill"> Skill Level(1-10):</label><br><br>
+     <input type="range" id="skill" name="skill" min="1" max="10 " value="5"><br>
+      </fieldset>
+      <label for="photo"> profile picture </label><br>
+      <input type="file" id="photo" name="photo" accept="image/*"><br>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms"> I agree to the terms and condition</label><br>
+      <button type="submit">Register</button><br>
+      <button type="reset">Clear Form</button><br>
+       </form>
+    </body>
+    
+</html>
